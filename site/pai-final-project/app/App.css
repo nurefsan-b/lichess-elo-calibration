@@ -1,0 +1,48 @@
+.page {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 18px;
+  line-height: 1.55;
+  color: #1b1b1b;
+  background: #ffffff;
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 16px 16px 64px;
+}
+.page h1 { font-size: 32px; line-height: 1.2; margin: 16px 0; }
+.page h2 { font-size: 26px; line-height: 1.25; margin: 48px 0 12px; padding-top: 24px; border-top: 1px solid #c9c9c9; }
+.page h3 { font-size: 20px; margin: 28px 0 4px; }
+.page .lead { font-size: 20px; }
+.page .note { font-size: 16px; color: #444444; }
+.page a { color: #1a5fb4; }
+.page a:focus-visible, .page select:focus-visible, .page input:focus-visible {
+  outline: 3px solid #1a5fb4;
+  outline-offset: 2px;
+}
+.page .scroll { overflow-x: auto; margin: 12px 0; }
+.page table { border-collapse: collapse; width: 100%; min-width: 620px; font-size: 16px; }
+.page th, .page td { border: 1px solid #b5b5b5; padding: 8px 10px; text-align: left; vertical-align: top; }
+.page thead th { background: #e9eef7; }
+.page tbody th { background: #f4f6fa; font-weight: 600; }
+.page .sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+.page .chart { width: 100%; margin: 12px 0; }
+.page .controls { margin: 16px 0; }
+.page .controls label { display: block; font-weight: 600; margin-top: 12px; }
+.page .controls input[type='range'] { width: 100%; margin: 6px 0; }
+.page .controls select { font-size: 18px; padding: 8px; max-width: 100%; margin-top: 6px; }
+.page .tag {
+  display: inline-block; font-size: 16px; font-weight: 700; color: #7a3d00;
+  background: #fff1e0; border: 1px solid #b35900; border-radius: 4px; padding: 0 6px; margin-right: 6px;
+}
+.page .verdict { font-weight: 700; }
+.page .verdict-held { color: #14693a; }
+.page .verdict-missed { color: #a8201a; }
+.page .verdict-inconclusive, .page .verdict-pending { color: #5c4400; }
+.page footer { margin-top: 48px; border-top: 1px solid #c9c9c9; padding-top: 16px; }
+.page .scroll:focus-visible { outline: 3px solid #1a5fb4; outline-offset: 2px; }
+.page .guesses { list-style: none; padding: 0; margin: 12px 0; }
+.page .guess { border: 1px solid #b5b5b5; border-radius: 8px; padding: 4px 14px; margin: 12px 0; background: #f7f9fc; }
+.page .guess p { margin: 8px 0; }
+.page .guess-head { font-weight: 700; }

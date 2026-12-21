@@ -1,0 +1,38 @@
+# Python ortamı ve önbellek
+.venv/
+__pycache__/
+*.pyc
+
+# Ham ve işlenmiş büyük veri dosyaları
+raw/
+data/
+*.zst
+*.pgn
+*.csv.gz
+
+# Node / Vite derleme çıktıları
+node_modules/
+dist/
+/package-lock.json
+/site/package-lock.json
+/site/tools/
+
+# IDE, işletim sistemi ve eklenti artıkları
+.github/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Video, arşiv ve teslim şablon klasörleri
+submission/
+*.mp4
+*.mov
+*.webm
+*.zip
+site/pai-final-project/thumbnail/
+site/pai-final-project/video/
+site/pai-final-project/writeup/
+
+# Notlar, AI kayıtları ve şablon markdown dosyaları (sadece kök README.md hariç)
+*.md
+!/README.md

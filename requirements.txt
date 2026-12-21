@@ -1,0 +1,5 @@
+zstandard
+numpy
+pandas
+scipy
+matplotlib
